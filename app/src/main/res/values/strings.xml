@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description">Lets VR Screen tap, swipe and type on the apps shown inside the VR view. It only acts on the VR Screen virtual display.</string>
+</resources>
